@@ -92,6 +92,12 @@ class Shiv:
   Some doors are still locked. Some goblins are still negotiating with product scope. 🧌🔐
 </p>
 
+<p align="center">
+  <a href="https://github.com/Shiva936/draft">
+    <img src="https://img.shields.io/badge/⚒️%20Draft-public%20repo-181717?style=for-the-badge&logo=github" alt="Draft public repo" />
+  </a>
+</p>
+
 ---
 
 ## 📡 github telemetry, but make it an unexplored quest

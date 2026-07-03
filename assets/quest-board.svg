@@ -34,8 +34,8 @@
       <path d="M22 68H228" stroke="#ff5ac8" stroke-width="2" stroke-dasharray="4 9"/>
       <text x="22" y="92" class="body">Change workflow layer</text>
       <text x="22" y="119" fill="#ffd6f0" font-size="12">safe checkpoints, clean intent</text>
-      <text x="22" y="139" fill="#ffd6f0" font-size="12">shape before commit</text>
-      <text x="22" y="170" fill="#ffd6f0" font-size="14">public build coming soon...</text>
+      <text x="22" y="139" fill="#ffd6f0" font-size="12">shape before finalized</text>
+      <text x="22" y="170" fill="#00ffcc" font-size="14" font-weight="700">🟢 Public Build: LIVE NOW</text>  
       <text x="22" y="205" class="yellow" font-size="15" font-weight="800">boss: commit chaos</text>
     </g>
     <g transform="translate(335 135)">

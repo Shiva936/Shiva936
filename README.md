@@ -54,13 +54,13 @@ Independent experiments in programming languages, compilers, operating systems a
 ## Things I find strangely beautiful
 
 <p align="center">
-  <img src="assets/08-complexity-from-simple-rules.svg" alt="Recursive harmonic curves showing complexity from simple rules" width="450">
-  <img src="assets/09-elegance-through-constraints.svg" alt="Nested rotating squares showing elegance through constraints" width="450">
+  <img src="assets/08-complexity-from-simple-rules.svg" alt="Recursive harmonic curves showing complexity from simple rules" width="400">
+  <img src="assets/09-elegance-through-constraints.svg" alt="Nested rotating squares showing elegance through constraints" width="400">
 </p>
 
 <p align="center">
-  <img src="assets/10-order-emerging-from-chaos.svg" alt="Interwoven harmonic waves showing emergent order" width="450">
-  <img src="assets/11-patterns-hiding-in-plain-sight.svg" alt="Botanical seed arrangement illustrating golden-angle phyllotaxis" width="450">
+  <img src="assets/10-order-emerging-from-chaos.svg" alt="Interwoven harmonic waves showing emergent order" width="400">
+  <img src="assets/11-patterns-hiding-in-plain-sight.svg" alt="Botanical seed arrangement illustrating golden-angle phyllotaxis" width="400">
 </p>
 
 Recursion. Deterministic systems. Emergent behaviour. Elegant abstractions. A well-designed instruction set. A beautifully simple algorithm. A distributed system that actually recovers.

@@ -1,5 +1,3 @@
-# Shiv Deepak Sharma
-
 <img src="assets/01-curious-machine.svg" alt="Cosmic orbital engraving introducing Shiv and The Curious Machine" width="960">
 
 **Software engineer · Systems nerd · Chronically curious.**
@@ -26,21 +24,21 @@ From machine instructions and memory to runtimes, distributed coordination, lang
 
 ### [OpenAEVC](https://github.com/calvehq/openaevc)
 
-<img src="assets/04-openaevc.svg" alt="OpenAEVC causal graph with authority, evidence and recovery branches" width="960">
-
 Rethinking how changes are represented, governed, verified and recovered. An exploration of protocols, change control, authority and trust.
+
+<img src="assets/04-openaevc.svg" alt="OpenAEVC causal graph with authority, evidence and recovery branches" width="960">
 
 ### [Calve](https://calve.dev)
 
-<img src="assets/05-calve.svg" alt="Calve geometric trajectories converging on a deliberate change" width="960">
-
 Exploring a more deliberate way for humans and machines to evolve software. Developer infrastructure built on OpenAEVC.
+
+<img src="assets/05-calve.svg" alt="Calve geometric trajectories converging on a deliberate change" width="960">
 
 ### Unpublished
 
-<img src="assets/06-unpublished-experiments.svg" alt="Orbital mathematical curves representing unpublished experiments" width="960">
-
 Independent experiments in programming languages, compilers, operating systems and alternative computing architectures. Some ideas need more time in the oven.
+
+<img src="assets/06-unpublished-experiments.svg" alt="Orbital mathematical curves representing unpublished experiments" width="960">
 
 ## My natural habitat
 

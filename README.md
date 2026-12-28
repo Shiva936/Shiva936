@@ -1,259 +1,110 @@
-<!--
-README.md for https://github.com/Shiva936/Shiva936
+# Shiv Deepak Sharma
 
-Theme:
-cheerful chaos systems goblin × futuristic arcade × founder-engineer credibility.
+<img src="assets/01-curious-machine.svg" alt="Cosmic orbital engraving introducing Shiv and The Curious Machine" width="960">
 
-Put these files in ./assets/
-├── chaos-hero.svg
-├── quest-board.svg
-├── silly-telemetry.svg
-├── bug-zoo.svg
-└── footer-party.svg
--->
+**Software engineer · Systems nerd · Chronically curious.**
+
+Somewhere between silicon, software and an unreasonable number of unfinished ideas.
+
+## A little about the human
+
+<img src="assets/02-the-human.svg" alt="Retro computer workstation with terminal, notebook and mug" width="960">
+
+I build backend systems professionally and explore the deeper layers of computing out of curiosity. Languages, compilers, kernels, distributed protocols and artificial intelligence are some of the rabbit holes I keep falling into.
+
+What fascinates me about computers is that even their most complicated behaviour ultimately emerges from remarkably simple rules. I enjoy tracing those rules, questioning their assumptions and occasionally trying to build something different.
+
+## Down the rabbit hole
+
+<img src="assets/03-down-the-rabbit-hole.svg" alt="Five layers of computation from intelligence to machine logic" width="960">
+
+From machine instructions and memory to runtimes, distributed coordination, languages and intelligent systems: I am interested in what happens at the boundaries between layers, not just within them.
+
+*Every abstraction is somebody else's implementation detail.*
+
+## Things emerging from the laboratory
+
+### [OpenAEVC](https://github.com/calvehq/openaevc)
+
+<img src="assets/04-openaevc.svg" alt="OpenAEVC causal graph with authority, evidence and recovery branches" width="960">
+
+Rethinking how changes are represented, governed, verified and recovered. An exploration of protocols, change control, authority and trust.
+
+### [Calve](https://calve.dev)
+
+<img src="assets/05-calve.svg" alt="Calve geometric trajectories converging on a deliberate change" width="960">
+
+Exploring a more deliberate way for humans and machines to evolve software. Developer infrastructure built on OpenAEVC.
+
+### Unpublished
+
+<img src="assets/06-unpublished-experiments.svg" alt="Orbital mathematical curves representing unpublished experiments" width="960">
+
+Independent experiments in programming languages, compilers, operating systems and alternative computing architectures. Some ideas need more time in the oven.
+
+## My natural habitat
+
+<img src="assets/07-geeks-toolkit.svg" alt="Illustrated toolkit of languages, Linux, databases and infrastructure" width="960">
+
+**Languages:** Go, Rust, Python, TypeScript.  
+**Systems:** Linux, Docker, Kubernetes, AWS.  
+**State and communication:** PostgreSQL, Redis, Kafka, gRPC.  
+**Observation:** OpenTelemetry.
+
+*Equipment changes. Curiosity persists.*
+
+## Things I find strangely beautiful
 
 <p align="center">
-  <img src="./assets/chaos-hero.svg" width="100%" alt="Shiv Deepak Sharma chaotic systems hero" />
+  <img src="assets/08-complexity-from-simple-rules.svg" alt="Recursive harmonic curves showing complexity from simple rules" width="450">
+  <img src="assets/09-elegance-through-constraints.svg" alt="Nested rotating squares showing elegance through constraints" width="450">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=22&duration=1900&pause=650&color=00F5FF&center=true&vCenter=true&width=1000&lines=hi%2C%20i%20am%20shiv%20%F0%9F%91%8B;backend%20systems%20goblin%20%F0%9F%A7%8C;AI%20infra%20tinkerer%20%F0%9F%A7%A0;developer%20trust%20gremlin%20%F0%9F%A7%BE;professional%20bug%20annoyer%20%F0%9F%90%9B;production%20systems%2C%20but%20make%20it%20sparkle%20%E2%9C%A8" alt="Animated typing intro" />
+  <img src="assets/10-order-emerging-from-chaos.svg" alt="Interwoven harmonic waves showing emergent order" width="450">
+  <img src="assets/11-patterns-hiding-in-plain-sight.svg" alt="Botanical seed arrangement illustrating golden-angle phyllotaxis" width="450">
 </p>
 
-<p align="center">
-  <a href="https://github.com/Shiva936">
-    <img src="https://img.shields.io/badge/Shiva936-github%20home-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/mood-caffeinated%20%2B%20suspiciously%20curious-ff5ac8?style=for-the-badge&labelColor=111827" alt="Mood" />
-  <img src="https://img.shields.io/badge/main%20weapon-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=111827" alt="Go" />
-  <img src="https://img.shields.io/badge/side%20quest-Rust-f97316?style=for-the-badge&logo=rust&logoColor=white&labelColor=111827" alt="Rust" />
-  <img src="https://img.shields.io/badge/boss%20fight-AI%20Agents-8aff00?style=for-the-badge&labelColor=111827" alt="AI Agents" />
-</p>
+Recursion. Deterministic systems. Emergent behaviour. Elegant abstractions. A well-designed instruction set. A beautifully simple algorithm. A distributed system that actually recovers.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340" alt="Coding animation" />
-</p>
+And occasionally, deleting more code than I write.
+
+## Anatomy of a curious mind
+
+<img src="assets/12-anatomy-of-a-curious-mind.svg" alt="Human side profile with mechanical and mathematical structures representing six intellectual faculties" width="960">
+
+| Faculty | Function |
+| :--- | :--- |
+| Curiosity | Generates questions faster than answers. |
+| Logic | Separates possibilities from probabilities. |
+| Imagination | Explores what does not yet exist. |
+| Skepticism | Prevents assumptions from becoming facts. |
+| Engineering | Converts ideas into testable reality. |
+| Humility | Acknowledges the limits of the entire system. |
+
+*The model is incomplete. So is the human.*
+
+## Unanswered questions
+
+<img src="assets/13-unanswered-questions.svg" alt="Open research notebook with questions and experimental diagrams" width="960">
+
+- What if version control is only one small part of a much larger problem?
+- What would programming languages look like if designed for humans and intelligent machines together?
+- What if authority, rather than process identity, became a fundamental computing primitive?
+- How much of modern software complexity is fundamental, and how much is inherited?
+
+More questions than answers. As it should be.
+
+## A small engineering manifesto
+
+I believe in building things that can explain themselves.
+
+Systems should be understandable, observable, recoverable and honest about their limitations. Performance should be measured. Trust should have boundaries. Complexity should justify its existence.
+
+I would rather have an interesting question than a fashionable answer.
 
 ---
 
-## 👋 Hi there, welcome to the tiny infrastructure carnival
+<img src="assets/14-stay-curious-human.svg" alt="Ringed planet and celestial geometry with the message Stay curious, human" width="960">
 
-I am **Shiv** — a backend / systems engineer who looked at modern AI agents and immediately started asking annoying questions like:
-
-> “Nice demo. But where are the permissions? Where are the receipts? Who approved the robot touching production? Why is this workflow held together by vibes, a shell script, and fear?” 🤖🧃💥
-
-So now I build toward systems that are **useful, observable, recoverable, permissioned, and boring in production** — chaotic only in the README.
-
-My serious side: **Go backend engineering, distributed systems, payments-grade correctness, observability, production services, data flows, reliability, and secure system boundaries.**
-
-My silly side: I treat bugs like tiny dungeon monsters and architecture docs like treasure maps drawn by a caffeinated raccoon. 🦝🗺️✨
-
----
-
-## 🧃 character selection screen
-
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>🧱 Backend Builder</h3>
-      <p>APIs, services, workers, data flows, idempotency, reconciliation, and boring reliability magic.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🧠 AI Infra Tinkerer</h3>
-      <p>Agents, local-first context, inference runtimes, tool execution, memory, permissions, and audit trails.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🧾 Trust Goblin</h3>
-      <p>Receipts, rollback, capabilities, sandboxing, least privilege, and proof that the system did the right thing.</p>
-    </td>
-  </tr>
-</table>
-
-```txt
-class Shiv:
-    default_mode = "systems goblin"
-    favorite_problem = "messy system boundary"
-    usual_response = "wait, what happens when this fails?"
-    special_move = "turn chaos into boxes, contracts, logs, and receipts"
-    weakness = "overthinking infrastructure"
-    rare_drop = "a README with too many emojis"
-```
-
----
-
-## 🗺️ current side quests
-
-<p align="center">
-  <img src="./assets/quest-board.svg" width="100%" alt="Secret project quest board" />
-</p>
-
-<p align="center">
-  <b>The quest board says enough for now.</b><br/>
-  Some doors are still locked. Some goblins are still negotiating with product scope. 🧌🔐
-</p>
-
-<p align="center">
-  <a href="https://github.com/Shiva936/draft">
-    <img src="https://img.shields.io/badge/⚒️%20Draft-public%20repo-181717?style=for-the-badge&logo=github" alt="Draft public repo" />
-  </a>
-</p>
-
----
-
-## 📡 github telemetry, but make it an unexplored quest
-
-<p align="center">
-  <img src="./assets/silly-telemetry.svg" width="100%" alt="Goofy GitHub telemetry dashboard" />
-</p>
-
-<p align="center">
-  <b>No generic scoreboard here.</b><br/>
-  My real telemetry is whether the system became safer, clearer, and harder to break. 🧯✨
-</p>
-
----
-
-## 🎒 inventory bag
-
-<table>
-  <tr>
-    <td><b>🗡️ Primary weapon</b></td>
-    <td>Go, backend services, distributed systems, APIs, workers, production debugging</td>
-  </tr>
-  <tr>
-    <td><b>🧪 Lab tools</b></td>
-    <td>Rust, Python, Linux, local inference, agents, runtime boundaries</td>
-  </tr>
-  <tr>
-    <td><b>🧰 Utility belt</b></td>
-    <td>PostgreSQL, Redis, queues, gRPC, observability, traces, logs, metrics</td>
-  </tr>
-  <tr>
-    <td><b>🧾 Trust items</b></td>
-    <td>Idempotency, reconciliation, audit trails, rollback, capability design, sandboxing</td>
-  </tr>
-  <tr>
-    <td><b>🍪 Emergency snacks</b></td>
-    <td>Architecture diagrams, TODO lists, coffee, stubborn optimism, and one suspicious shell script</td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,python,postgres,redis,linux,docker,git,github,vscode&theme=dark" alt="Skill icons" />
-</p>
-
----
-
-## 🐛 production bug zoo
-
-<p align="center">
-  <img src="./assets/bug-zoo.svg" width="100%" alt="Production bug zoo" />
-</p>
-
-<p align="center">
-  I like systems where every monster has a name, every risk has a boundary, and every failure has a recovery path. 🧌🧪🧯
-</p>
-
----
-
-## 🧠 my brain when looking at a system
-
-```mermaid
-graph TD
-    A["😵 messy problem"] --> B["🔍 find hidden boundaries"]
-    B --> C["🧱 define contracts"]
-    C --> D["🛡️ add permissions + safety"]
-    D --> E["📜 add logs, traces, receipts"]
-    E --> F["🧪 test weird failure paths"]
-    F --> G["🚀 ship the tiny rocket"]
-    G --> H["🐛 bug appears wearing sunglasses"]
-    H --> B
-```
-
----
-
-## 🥳 things I get weirdly excited about
-
-- 🧾 **Commit receipts** for AI-generated code.
-- 🛡️ **Capability-based permissions** instead of “just trust the agent bro.”
-- 🧠 **Local-first AI systems** where users own their context and memory.
-- 🧰 **Backend correctness**: retries, reconciliation, recovery, idempotency.
-- 📡 **Observability** that tells the truth when everything is on fire.
-- 🏗️ **Architecture that survives production**, not just whiteboards.
-- 🧌 **Tiny infrastructure goblins** that become serious products.
-- 🪤 **Failure traps** that catch bugs before users do.
-- 🚪 **Hidden boundaries** that explain why a system feels cursed.
-
----
-
-## 🎮 unlockable collaboration modes
-
-<table>
-  <tr>
-    <td align="center"><b>🚀 Startup Mode</b></td>
-    <td>Give me ambiguity, constraints, and a hard problem. I will turn it into a buildable system.</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧯 Production Mode</b></td>
-    <td>Give me a messy backend, failure-prone workflow, or unclear system boundary. I will chase the gremlins.</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🤖 Agent Mode</b></td>
-    <td>Give me AI automation that feels too magical. I will add permissions, audit, rollback, and trust.</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧠 Research Mode</b></td>
-    <td>Give me a strange infrastructure thesis. I will overthink it until it becomes an architecture.</td>
-  </tr>
-</table>
-
----
-
-## 🔭 currently doing
-
-```txt
-🔭 Working on:        hidden infra quests + Draft
-🌱 Learning:          deeper Rust / systems / AI runtime boundaries
-💬 Ask me about:      Go, backend systems, observability, AI-agent safety, weird infra ideas
-🤝 Collaborate on:    developer tools, platform engineering, runtime systems, secure automation
-⚡ Fun fact:          I name bugs like RPG enemies so they become easier to defeat
-```
-
----
-
-## 🪩 tiny manifesto
-
-```txt
-I do not want AI systems that feel like haunted autocomplete.
-I want systems with boundaries.
-I want agents with receipts.
-I want developer tools that make code safer, not just faster.
-I want local-first infrastructure where users keep control.
-I want production systems that fail loudly, recover cleanly, and explain what happened.
-
-Also, I want all of this with more emojis.
-```
-
----
-
-## 📬 summon me for
-
-<p align="center">
-  <img src="https://img.shields.io/badge/backend%20systems-%F0%9F%A7%B1-00f5ff?style=for-the-badge&labelColor=111827" />
-  <img src="https://img.shields.io/badge/AI%20infra-%F0%9F%A7%A0-ff5ac8?style=for-the-badge&labelColor=111827" />
-  <img src="https://img.shields.io/badge/developer%20tools-%F0%9F%A7%B0-fff176?style=for-the-badge&labelColor=111827" />
-  <img src="https://img.shields.io/badge/secure%20automation-%F0%9F%9B%A1%EF%B8%8F-8aff00?style=for-the-badge&labelColor=111827" />
-  <img src="https://img.shields.io/badge/runtime%20systems-%E2%9A%99%EF%B8%8F-9b5cff?style=for-the-badge&labelColor=111827" />
-</p>
-
-<p align="center">
-  <b>Bring me a hard infrastructure problem, a cursed developer workflow, an AI-agent reliability mess, or a production bug wearing a tiny hat.</b>
-</p>
-
-<p align="center">
-  <b>I will not just implement it. I will turn it into a system.</b> 🧃🚀✨
-</p>
-
-<p align="center">
-  <img src="./assets/footer-party.svg" width="100%" alt="Cheerful footer" />
-</p>
+*The universe is complicated enough. Our software doesn't always have to be.*

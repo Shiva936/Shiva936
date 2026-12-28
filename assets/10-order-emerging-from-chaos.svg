@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc"><title id="title">Order emerging from chaos</title><desc id="desc">A vintage scientific plate of superposed harmonic waves.</desc><rect width="960" height="600" fill="#181b20"/><rect x="14" y="14" width="932" height="572" fill="none" stroke="#454740"/>
-<text x="36" y="40" font-family="monospace" font-size="12" fill="#bcb9a5" text-anchor="start">FIG. 010 / STUDIES IN INTERFERENCE</text>
+<text x="36" y="40" font-family="monospace" font-size="12" fill="#bcb9a5" text-anchor="start">STUDIES IN INTERFERENCE</text>
 <text x="924" y="40" font-family="monospace" font-size="12" fill="#bcb9a5" text-anchor="end">HARMONIC SPECIMEN / 03</text>
 <text x="36" y="84" font-family="Georgia,serif" font-size="38" fill="#eee8d9" text-anchor="start">Order emerging from chaos.</text>
 <path d="M36 102H924M36 548H924" stroke="#454740" fill="none"/>
@@ -131,5 +131,4 @@
 <text x="900" y="126" font-family="monospace" font-size="12" fill="#8fbaa8" text-anchor="end">02 / HARMONIC SUPERPOSITION</text>
 <text x="60" y="532" font-family="monospace" font-size="11" fill="#bcb9a5" text-anchor="start">f(t) = 65 sin(4t + φ) + 45 sin(7t − 1.8φ) + 22 cos(11t + 2.5φ)</text>
 <text x="36" y="572" font-family="monospace" font-size="11" fill="#bcb9a5" text-anchor="start">ORDER IS SOMETIMES A MATTER OF PERSPECTIVE.</text>
-<text x="924" y="572" font-family="monospace" font-size="11" fill="#bcb9a5" text-anchor="end">PLATE X / XIV</text>
 </svg>

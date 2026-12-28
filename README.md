@@ -67,21 +67,6 @@ Recursion. Deterministic systems. Emergent behaviour. Elegant abstractions. A we
 
 And occasionally, deleting more code than I write.
 
-## Anatomy of a curious mind
-
-<img src="assets/12-anatomy-of-a-curious-mind.svg" alt="Human side profile with mechanical and mathematical structures representing six intellectual faculties" width="960">
-
-| Faculty | Function |
-| :--- | :--- |
-| Curiosity | Generates questions faster than answers. |
-| Logic | Separates possibilities from probabilities. |
-| Imagination | Explores what does not yet exist. |
-| Skepticism | Prevents assumptions from becoming facts. |
-| Engineering | Converts ideas into testable reality. |
-| Humility | Acknowledges the limits of the entire system. |
-
-*The model is incomplete. So is the human.*
-
 ## Unanswered questions
 
 <img src="assets/13-unanswered-questions.svg" alt="Open research notebook with questions and experimental diagrams" width="960">
